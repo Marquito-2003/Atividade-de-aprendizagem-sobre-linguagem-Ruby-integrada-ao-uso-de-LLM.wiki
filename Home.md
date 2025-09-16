@@ -1,3 +1,5 @@
+Explicação das principais estruturas utilizadas para o desenvolvimento dos exercícios (explicação do algoritmo em si).
+
 Exercício 1 — palindrome? e contador?
 
 palindrome? normaliza a string (minúsculas e remoção de caracteres não alfabéticos) e compara com seu reverse para verificar palíndromos — operação linear no tamanho da string. contador? extrai palavras via regex e usa tally para gerar um hash de frequências; também linear no texto. Observação: as regex usadas cobrem apenas ASCII a–z; para português use normalização Unicode.
