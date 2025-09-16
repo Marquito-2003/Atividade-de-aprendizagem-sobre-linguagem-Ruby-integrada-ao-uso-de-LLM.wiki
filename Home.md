@@ -23,3 +23,13 @@ A estrutura-chave é a metaprogramação em Ruby: definir métodos dinamicamente
 ### Exercício 6a — Conversor de moedas (Numeric#method_missing)
 
 As estruturas envolvidas são extension points da linguagem (Numeric), um hash de taxas (@@currencies) e um objeto auxiliar CurrencyConverter. O algoritmo usa method_missing para interceptar chamadas estilo DSL (por exemplo 5.dollars): remove plural, checa se a moeda existe e converte o valor para uma representação canônica (dólares) encapsulada no CurrencyConverter. O método in(target) realiza a conversão inversa dividindo pelo rate. Também implementa respond_to_missing? para compatibilidade com reflexão. Vantagem: sintaxe fluente e legível; desvantagem: method_missing pode mascarar erros de digitação e @@ compartilha estado entre classes.
+
+### Exercício 6b — String#contador
+
+O código estende a classe String adicionando o método contador que normaliza a string com downcase, extrai palavras por regex (scan(/\b[a-z]+\b/)) e usa tally para retornar um Hash com as contagens de cada palavra. As estruturas principais são a própria String, a expressão regular para tokenização e o Hash resultante; o algoritmo percorre o texto uma vez (complexidade linear) e é direto de implementar. Observação prática: a regex usa apenas a–z ASCII — para suportar português use \p{L} e normalização Unicode (unicode_normalize) antes do scan.
+Arquivo: exercicio6b/string_contador.rb — Executar: ruby string_contador.rb.
+
+### Exercício 6c — Enumerable#palindrome?
+
+A extensão adiciona palindrome? ao módulo Enumerable: converte o enumerável em array (to_a) e compara com sua versão invertida (arr == arr.reverse). As estruturas principais são Enumerable/Array e a comparação direta de sequência; o algoritmo é simples e tem custo O(n) em tempo e espaço porque materializa to_a. É apropriado para enumeráveis finitos; para grandes coleções ou streams infinitos preferem-se algoritmos com dois ponteiros (sem construir o array) quando possível, embora isso exija acesso indexado ou armazenamento parcial.
+Arquivo: exercicio6c/enumerable_palindrome.rb — Executar: ruby enumerable_palindrome.rb.
