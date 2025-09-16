@@ -1,0 +1,11 @@
+## Análise do tempo e esforço para: entender, desenvolver, analisar criteriosamente as respostas. E o seu feedback final sobre a experiência.
+
+Para entender os exercícios, eu percebi que os mais simples, como o de palíndromo, contagem de palavras, anagramas e até a classe Dessert, levaram pouco tempo para compreender, coisa de 10 a 30 minutos cada. Já os mais complexos, como o torneio de pedra-papel-tesoura, a metaprogramação com attr_accessor_with_history e o conversor de moedas com method_missing, exigiram mais atenção e estudo, ficando entre 30 minutos e 1 hora cada. No geral, para ler e realmente absorver todos, eu diria que gastei de 3 a 6 horas.
+
+Na parte de desenvolver, pequenas correções ou melhorias rápidas levaram pouco tempo, uns 10 a 30 minutos por exercício. Mas quando eu pensei em refatorar coisas maiores, como trocar method_missing por define_method ou melhorar a lógica de agrupamento de anagramas, isso já demandaria 1 a 3 horas cada. Se eu quisesse deixar tudo redondo, com testes e documentação, esse esforço total facilmente passaria de 8 a 14 horas.
+
+Já a análise crítica, revisando a fundo e procurando pontos fracos, casos de borda e melhorias de performance, leva mais tempo. Eu calculei que seria entre meia hora e duas horas por exercício, e para o conjunto completo algo entre 4 e 8 horas. Se fosse preparar um relatório completo ou aplicar correções detalhadas, somaria ainda mais umas 2 horas.
+
+Somando tudo, eu vejo que para deixar o projeto bem documentado, testado e revisado, o esforço total fica entre 17 e 40 horas, dependendo do nível de detalhe que eu quisesse atingir.
+
+No fim, a experiência foi positiva porque me obrigou a explorar diferentes partes do Ruby: OO, recursão, regex, metaprogramação e até extensões de classes. Meu feedback é que o caminho mais prático é começar pelo básico — garantir testes automáticos (RSpec ou Minitest), ajustar regex para suportar Unicode, evitar monkey-patches globais e substituir method_missing ou class_eval quando possível. Depois disso, dá pra pensar em melhorias maiores, como refatorar para refinements ou composições.
